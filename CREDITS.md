@@ -2,7 +2,7 @@
 
 Toutes les images du jeu sont libres de droits : **CC0** ou **domaine public** (usage commercial autorisé, aucune attribution obligatoire). Elles sont listées ici par courtoisie et pour la traçabilité.
 
-- **Silhouettes** : [PhyloPic](https://www.phylopic.org) (êtres vivants, uniquement des images CC0 / Public Domain Mark) et [FreeSVG](https://freesvg.org) (tout le site est sous CC0). Chaque fichier a été recadré au pixel près (le bas du dessin = le sol) et optimisé avec [SVGO](https://github.com/svg/svgo) ; le jeu les recolore d’une seule teinte au rendu.
+- **Silhouettes** : [PhyloPic](https://www.phylopic.org) (êtres vivants, uniquement des images CC0 / Public Domain Mark) et [FreeSVG](https://freesvg.org) (tout le site est sous CC0), complétés par [Openclipart](https://openclipart.org/share) (tout le site est sous CC0) pour la cuisine, dont les dessins ont été vectorisés en un seul tracé plein. Chaque fichier a été recadré au pixel près (le bas du dessin = le sol) et optimisé avec [SVGO](https://github.com/svg/svgo) ; le jeu les recolore d’une seule teinte au rendu.
 - **Pays** : contours [Natural Earth](https://www.naturalearthdata.com/) 1:50m (domaine public, [conditions d’utilisation](https://www.naturalearthdata.com/about/terms-of-use/)), projetés en projection azimutale équivalente de Lambert centrée sur chaque pays : toutes les cartes partagent la même échelle et la superficie affichée est calculée sur ces contours. Les territoires éloignés sont exclus (outre-mer français, Canaries, Açores, Alaska, Hawaï, île de Pâques, Svalbard, îles subantarctiques).
 
 ## Animaux & nature
@@ -161,7 +161,6 @@ Toutes les images du jeu sont libres de droits : **CC0** ou **domaine public** (
 | Une chaise | `public/silhouettes/chair.svg` | [FreeSVG](https://freesvg.org/black-chair-silhouette) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Une bouteille d’eau 1,5 L | `public/silhouettes/bottle.svg` | [FreeSVG](https://freesvg.org/plastic-water-bottle-1574768472) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Une canette | `public/silhouettes/can.svg` | [FreeSVG](https://freesvg.org/soda-can) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Un mug | `public/silhouettes/mug.svg` | [FreeSVG](https://freesvg.org/vector-image-of-blue-hot-beverage-mug) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Un smartphone | `public/silhouettes/phone.svg` | [FreeSVG](https://freesvg.org/1271773637) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Un ballon de foot | `public/silhouettes/ball.svg` | [FreeSVG](https://freesvg.org/vector-drawing-of-soccer-ball-pictogram) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Un panier de basket | — | dessin géométrique dans `public/objects.js` | — |
@@ -170,15 +169,10 @@ Toutes les images du jeu sont libres de droits : **CC0** ou **domaine public** (
 | Un piano à queue de concert | `public/silhouettes/grandpiano.svg` | [FreeSVG](https://freesvg.org/vector-clip-art-of-a-grand-piano) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Un violon | `public/silhouettes/violin.svg` | [FreeSVG](https://freesvg.org/detailed-violin-silhouette) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Une ampoule | `public/silhouettes/bulb.svg` | [FreeSVG](https://freesvg.org/light-bulb-silhouette-2) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Une banane | `public/silhouettes/banana.svg` | [FreeSVG](https://freesvg.org/nicubunu-banana) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Une pomme | `public/silhouettes/apple.svg` | [FreeSVG](https://freesvg.org/vector-image-of-apple-fruit-icon) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Un crayon | `public/silhouettes/pencil.svg` | [FreeSVG](https://freesvg.org/pencil-silhouette-1578927801) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Une paire de ciseaux ouverte | `public/silhouettes/scissors.svg` | [FreeSVG](https://freesvg.org/scissors-silhouette-drawing) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Un lave-linge | `public/silhouettes/washer.svg` | [FreeSVG](https://freesvg.org/washing-machine-icon) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Une brosse à dents | `public/silhouettes/toothbrush.svg` | [FreeSVG](https://freesvg.org/1447656160) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Une fourchette | `public/silhouettes/fork.svg` | [FreeSVG](https://freesvg.org/fork-silhouette-image) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Un verre à vin | `public/silhouettes/wineglass.svg` | [FreeSVG](https://freesvg.org/wine-glass-logo-concept) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
-| Une théière | `public/silhouettes/teapot.svg` | [FreeSVG](https://freesvg.org/1500568920) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Une horloge comtoise | `public/silhouettes/clock.svg` | [FreeSVG](https://freesvg.org/grandfather-clock) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Un canapé trois places | `public/silhouettes/sofa.svg` | [FreeSVG](https://freesvg.org/rfc1394-purple-sofa) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Un escabeau | `public/silhouettes/ladder.svg` | [FreeSVG](https://freesvg.org/step-ladder) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
@@ -189,6 +183,69 @@ Toutes les images du jeu sont libres de droits : **CC0** ou **domaine public** (
 | Un ordinateur portable 13 pouces | `public/silhouettes/laptop.svg` | [FreeSVG](https://freesvg.org/laptop-computer-silhouette) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Une lampe de bureau | `public/silhouettes/desklamp.svg` | [FreeSVG](https://freesvg.org/desk-lamp) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | Une baignoire | `public/silhouettes/bathtub.svg` | [FreeSVG](https://freesvg.org/side-view-of-bathtub-vector-illustration) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+
+## Cuisine & nourriture
+
+| Objet | Fichier | Source | Licence |
+| --- | --- | --- | --- |
+| Une pomme | `public/silhouettes/apple.svg` | [FreeSVG](https://freesvg.org/vector-image-of-apple-fruit-icon) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une banane | `public/silhouettes/banana.svg` | [FreeSVG](https://freesvg.org/nicubunu-banana) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un mug | `public/silhouettes/mug.svg` | [FreeSVG](https://freesvg.org/vector-image-of-blue-hot-beverage-mug) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une théière | `public/silhouettes/teapot.svg` | [FreeSVG](https://freesvg.org/1500568920) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un verre à vin | `public/silhouettes/wineglass.svg` | [FreeSVG](https://freesvg.org/wine-glass-logo-concept) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une fourchette | `public/silhouettes/fork.svg` | [FreeSVG](https://freesvg.org/fork-silhouette-image) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une poêle en fonte (manche compris) | `public/silhouettes/fryingpan.svg` | [Openclipart](https://openclipart.org/detail/326329/fry-pan-with-eggs) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une casserole (manche compris) | `public/silhouettes/saucepan.svg` | [Openclipart](https://openclipart.org/detail/245054/milk-pot-coloured) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un faitout (anses comprises) | `public/silhouettes/stewpot.svg` | [Openclipart](https://openclipart.org/detail/220843/cooking-pot-lineart) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un fouet | `public/silhouettes/whisk.svg` | [Openclipart](https://openclipart.org/detail/354329/kitchen-whisk) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un rouleau à pâtisserie | `public/silhouettes/rollingpin.svg` | [Openclipart](https://openclipart.org/detail/308185/brown-rolling-pin) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une cuillère en bois | `public/silhouettes/woodenspoon.svg` | [Openclipart](https://openclipart.org/detail/170122/cooking-spoon) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une petite cuillère | `public/silhouettes/teaspoon.svg` | [Openclipart](https://openclipart.org/detail/27690/flatware-spoon) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une louche | `public/silhouettes/ladle.svg` | [Openclipart](https://openclipart.org/detail/218963/ladlewooden) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une spatule ajourée | `public/silhouettes/spatula.svg` | [Openclipart](https://openclipart.org/detail/301196/turner-spatula-for-cooking) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un couteau de chef | `public/silhouettes/chefknife.svg` | [Openclipart](https://openclipart.org/detail/161719/chefs-knife-cuchillo-de-chef) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un hachoir de boucher | `public/silhouettes/cleaver.svg` | [Openclipart](https://openclipart.org/detail/333297/meat-cleaver) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un tire-bouchon | `public/silhouettes/corkscrew.svg` | [Openclipart](https://openclipart.org/detail/202162/corkscrew) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une cafetière italienne 6 tasses | `public/silhouettes/mokapot.svg` | [Openclipart](https://openclipart.org/detail/167704/coffee-maker) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un grille-pain (tartines comprises) | `public/silhouettes/toaster.svg` | [Openclipart](https://openclipart.org/detail/169926/kitchen-icon-toaster) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un blender | `public/silhouettes/blender.svg` | [Openclipart](https://openclipart.org/detail/257402/blender) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une râpe à fromage | `public/silhouettes/grater.svg` | [Openclipart](https://openclipart.org/detail/169912/kitchen-icon-grater) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une bouilloire à sifflet | `public/silhouettes/kettle.svg` | [Openclipart](https://openclipart.org/detail/301494/kettle) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un robot pâtissier | `public/silhouettes/standmixer.svg` | [Openclipart](https://openclipart.org/detail/293112/upright-stand-mixer) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une planche à découper (manche compris) | `public/silhouettes/cuttingboard.svg` | [Openclipart](https://openclipart.org/detail/310686/cutting-board) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une baguette de pain | `public/silhouettes/baguette.svg` | [Openclipart](https://openclipart.org/detail/205998/baguette-3) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un croissant | `public/silhouettes/croissant.svg` | [Openclipart](https://openclipart.org/detail/296502/croissant-icon-2) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une part de pizza | `public/silhouettes/pizzaslice.svg` | [Openclipart](https://openclipart.org/detail/183841/pizza-slice-in-tango-colors) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un hamburger | `public/silhouettes/burger.svg` | [Openclipart](https://openclipart.org/detail/196148/hamburger) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un hot-dog | `public/silhouettes/hotdog.svg` | [Openclipart](https://openclipart.org/detail/257611/hot-dog) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un cornet de glace | `public/silhouettes/icecream.svg` | [Openclipart](https://openclipart.org/detail/250162/chocolate-icecream-cone) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un œuf de poule | `public/silhouettes/egg.svg` | [Openclipart](https://openclipart.org/detail/191742/blue-lace-easter-egg) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une carotte | `public/silhouettes/carrot.svg` | [Openclipart](https://openclipart.org/detail/312770/carrot) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un ananas (feuilles comprises) | `public/silhouettes/pineapple.svg` | [Openclipart](https://openclipart.org/detail/189424/pineapple-ananasas) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une fraise | `public/silhouettes/strawberry.svg` | [Openclipart](https://openclipart.org/detail/2522/strawberry) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une pastèque | `public/silhouettes/watermelon.svg` | [Openclipart](https://openclipart.org/detail/252323/watermelonface) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une poire (queue comprise) | `public/silhouettes/pear.svg` | [Openclipart](https://openclipart.org/detail/8535/simple-fruit-pear) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un citron | `public/silhouettes/lemon.svg` | [Openclipart](https://openclipart.org/detail/217715/lemon) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un champignon de Paris | `public/silhouettes/mushroom.svg` | [Openclipart](https://openclipart.org/detail/183884/orange-mushroom-house) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une aubergine | `public/silhouettes/eggplant.svg` | [Openclipart](https://openclipart.org/detail/284320/eggplant) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une citrouille | `public/silhouettes/pumpkin.svg` | [Openclipart](https://openclipart.org/detail/86665/plain-pumpkin) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un poivron (queue comprise) | `public/silhouettes/bellpepper.svg` | [Openclipart](https://openclipart.org/detail/21365/vegetables-set) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un épi de maïs (feuilles comprises) | `public/silhouettes/corn.svg` | [Openclipart](https://openclipart.org/detail/24062/ear-of-corn-colored) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un camembert entamé | `public/silhouettes/camembert.svg` | [Openclipart](https://openclipart.org/detail/1696/cheese) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un cupcake | `public/silhouettes/cupcake.svg` | [Openclipart](https://openclipart.org/detail/181294/cupcake) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un gâteau de mariage à trois étages | `public/silhouettes/weddingcake.svg` | [Openclipart](https://openclipart.org/detail/24496/cake-1) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un donut | `public/silhouettes/donut.svg` | [Openclipart](https://openclipart.org/detail/248892/fall-or-halloween-donut) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une bouteille de champagne | `public/silhouettes/champagne.svg` | [Openclipart](https://openclipart.org/detail/21800/champagne-bottle) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une cerise (queue comprise) | `public/silhouettes/cherry.svg` | [Openclipart](https://openclipart.org/detail/1188/cherry) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un brocoli | `public/silhouettes/broccoli.svg` | [Openclipart](https://openclipart.org/detail/225706/broccoli-no-lineart) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une tête d’ail | `public/silhouettes/garlic.svg` | [Openclipart](https://openclipart.org/detail/210614/spice-garlic) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un avocat (le fruit) | `public/silhouettes/avocado.svg` | [Openclipart](https://openclipart.org/detail/330417/avocado-isolated) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un poulet rôti | `public/silhouettes/roastchicken.svg` | [Openclipart](https://openclipart.org/detail/300976/roast-chicken) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un taco | `public/silhouettes/taco.svg` | [Openclipart](https://openclipart.org/detail/337526/one-taco) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Une grappe de raisin | `public/silhouettes/grapes.svg` | [Openclipart](https://openclipart.org/detail/29791/purple-grapes) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un bretzel | `public/silhouettes/pretzel.svg` | [Openclipart](https://openclipart.org/detail/22714/pretzel-icon) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un bonhomme en pain d’épices | `public/silhouettes/gingerbread.svg` | [Openclipart](https://openclipart.org/detail/174136/gingerbread-man) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| Un cornet de frites | `public/silhouettes/fries.svg` | [Openclipart](https://openclipart.org/detail/71617/french-fries-line-art) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 
 ## Pays
 
