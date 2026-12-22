@@ -1,6 +1,6 @@
 # Big or Small
 
-Jeu multijoueur d’estimation de tailles. À chaque manche, une silhouette apparaît à côté d’un objet de référence : redimensionne-la jusqu’à sa vraie taille avant la fin du chrono. Jusqu’à 100 points par manche.
+Jeu multijoueur d’estimation de tailles. À chaque manche, une silhouette apparaît à côté d’un objet de référence : redimensionne-la jusqu’à sa vraie taille avant la fin du chrono. Aucune taille, surface ou échelle n’est affichée tant que la réponse n’est pas validée. Jusqu’à 100 points par manche.
 
 - Un joueur crée une partie et partage le code (ou le lien d’invitation).
 - L’hôte choisit une catégorie, ou « Toutes catégories » (chaque manche tire alors une catégorie, en les passant toutes avant d’en répéter une) : **Animaux & nature** (62), **Préhistoire** (19), **Véhicules** (23), **Monuments & bâtiments** (23), **Objets du quotidien** (33) et **Pays** (55), soit 215 objets. Les deux objets d’une manche sont toujours de la même catégorie.

@@ -153,7 +153,6 @@ input:focus, select:focus { outline: none; border-color: var(--ink); }
 }
 .controls { display: flex; align-items: center; gap: 12px; margin-top: 14px; flex-wrap: wrap; }
 .controls input[type='range'] { flex: 1; min-width: 140px; accent-color: var(--accent); min-height: 0; border: 0; background: none; padding: 0; }
-.readout { min-width: 92px; text-align: center; font-weight: 700; font-size: 1.05rem; }
 #btn-lock { min-width: 140px; }
 .locked-msg { color: var(--good); font-weight: 700; }
 

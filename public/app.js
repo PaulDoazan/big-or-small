@@ -142,8 +142,9 @@ function niceStep(raw) {
  * Draws two slots on a ground line: slot 0 holds the reference, slot 1 holds one
  * or more layers of the target (guess, truth). Zooms so everything fits.
  * layers: [{ obj, h (metres), color, opacity, label? }]
+ * measures: scale grid and real size of the reference; off whenever the answer is still to be found.
  */
-function drawScene(svg, { ref, layers, grid = true, truthLine = null, handle = false, compact = false }) {
+function drawScene(svg, { ref, layers, measures = true, truthLine = null, handle = false, compact = false }) {
   const W = svg.clientWidth || 600;
   const H = svg.clientHeight || 300;
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
@@ -159,7 +160,7 @@ function drawScene(svg, { ref, layers, grid = true, truthLine = null, handle = f
   const tgtX = refX + refW * scale + gap;
 
   let out = '';
-  if (grid) {
+  if (measures) {
     const step = niceStep((compact ? 34 : 56) / scale);
     for (let v = step, i = 0; ground - v * scale > 4 && i < 60; v += step, i++) {
       const y = ground - v * scale;
@@ -167,7 +168,7 @@ function drawScene(svg, { ref, layers, grid = true, truthLine = null, handle = f
       if (!compact) out += `<text x="8" y="${y - 5}" style="fill:var(--grid-text);font-family:var(--mono)" font-size="11">${fmtLen(v)}</text>`;
     }
   }
-  // Countries float on the map: no ground line, only the scale grid.
+  // Countries float on the map: no ground line.
   if (ref.obj.cat !== 'pays') out += `<line x1="0" x2="${W}" y1="${ground}" y2="${ground}" style="stroke:var(--ink)" stroke-width="2"/>`;
 
   const place = (obj, h, x, color, opacity = 1) => {
@@ -190,7 +191,7 @@ function drawScene(svg, { ref, layers, grid = true, truthLine = null, handle = f
     out += `<line x1="${x1}" x2="${x2}" y1="${y}" y2="${y}" stroke="${TRUTH}" stroke-width="2" stroke-dasharray="5 4"/>`;
   }
 
-  if (!compact) {
+  if (measures && !compact) {
     const refLabelY = ground + 22;
     out += `<text x="${refX + (refW * scale) / 2}" y="${refLabelY}" text-anchor="middle" style="fill:var(--ink-2);font-family:var(--mono)" font-size="12">${esc(fmtValue(ref.obj, ref.h))}</text>`;
   }
@@ -362,12 +363,11 @@ function updateGameView() {
     ref: { obj: ref, h: ref.h },
     layers: [{ obj: tgt, h: ratio * ref.h, color }],
     handle: !locked,
-    // No scale grid while guessing: reading sizes off it would make the round trivial.
-    grid: false,
+    // No figures at all while guessing: any size shown would turn the round into arithmetic.
+    measures: false,
   });
   $('stage').classList.toggle('locked', locked);
   $('slider').value = String(sliderFromRatio(ratio));
-  $('readout').textContent = fmtValue(tgt, ratio * ref.h);
   for (const id of ['slider', 'btn-minus', 'btn-plus', 'btn-lock']) $(id).disabled = locked;
   $('btn-lock').textContent = locked ? 'Validé ✓' : 'Valider';
 }
@@ -547,7 +547,7 @@ function drawDemo() {
   // The demo svg uses a fixed viewBox; give drawScene its logical size.
   Object.defineProperty(svg, 'clientWidth', { value: 600, configurable: true });
   Object.defineProperty(svg, 'clientHeight', { value: 220, configurable: true });
-  drawScene(svg, { ref: { obj: ref, h: ref.h }, layers: [{ obj: tgt, h: r * ref.h, color: '#ff5a36' }], handle: true });
+  drawScene(svg, { ref: { obj: ref, h: ref.h }, layers: [{ obj: tgt, h: r * ref.h, color: '#ff5a36' }], handle: true, measures: false });
 }
 function demoLoop() {
   drawDemo();
